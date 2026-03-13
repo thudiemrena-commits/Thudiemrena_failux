@@ -1,5 +1,3 @@
-# Thudiemrena_failux
-loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/REPO/main/thudiemrena.lua"))()
 -- [[ @THUDIEMRENA V16.12 - ULTIMATE FIX - BY MO KI MA ]] --
 local lp = game.Players.LocalPlayer
 local RS = game:GetService("RunService")
